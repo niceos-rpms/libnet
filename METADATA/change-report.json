@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libnet",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.3-1",
+        "old": "1.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libnet",
+        "old": "libnet"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.3",
+        "old": "1.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "libnet-1.3.tar.gz",
+        "libnet-config.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b5207b1d99e0aac121925bebfc78fc46fe9ae4f5d504eff3951f9400acf8f7df",
+      "exists_in_core": true,
+      "new_sha256": "b5207b1d99e0aac121925bebfc78fc46fe9ae4f5d504eff3951f9400acf8f7df",
+      "old_lock_sha256": "b5207b1d99e0aac121925bebfc78fc46fe9ae4f5d504eff3951f9400acf8f7df"
+    },
+    "spec_file": "libnet.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libnet",
+  "run_id": "20260427T175349Z"
+}

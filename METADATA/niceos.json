@@ -1,0 +1,117 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:libnet:libnet:*:*:*:*:*:*:*:*",
+      "reason": "github libnet/libnet"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "pod2man",
+      "doxygen",
+      "gcc",
+      "graphviz",
+      "make"
+    ],
+    "Requires": [
+      "libnet(x86-64) = 1.3-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libnet@1.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7e8b6e8c0d7b23038a8ca96f7dd59dd7a39bc60ab426bd4f4b196391142e58aa",
+  "metadata_format": 2,
+  "package_dir": "libnet",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libnet.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libnet-1.3.tar.gz",
+        "gost12": "8fac44467309ed01ee7e277da1c3d5f5e46234f2ae8b2234a5bea5f852938fec",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libnet-1.3.tar.gz",
+        "remote_url": "https://github.com/libnet/libnet/releases/download/v1.3/libnet-1.3.tar.gz",
+        "sha256": "ad1e2dd9b500c58ee462acd839d0a0ea9a2b9248a1287840bc601e774fb6b28f",
+        "size": 595500,
+        "token": "https://github.com/libnet/libnet/releases/download/v1.3/libnet-1.3.tar.gz",
+        "wanted": "libnet-1.3.tar.gz"
+      },
+      {
+        "dst_name": "libnet-config.patch",
+        "gost12": "4002858a88854155dafd372376eb51673b4359cfa553f17a4cd9ce66311ade26",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "libnet-config.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libnet/raw/rawhide/f/libnet-config.patch",
+        "sha256": "e50b4508e6406fe82126efa5872d122521b69c09a509cf020c49968add56f921",
+        "size": 447,
+        "token": "https://src.fedoraproject.org/rpms/libnet/raw/rawhide/f/libnet-config.patch",
+        "wanted": "libnet-config.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3-1",
+    "gost12": "cf0fc4f7bc7a55b6763deeb4d08317b5b889194f8ecd686ea11efda213ba91bc",
+    "license": "BSD-2-Clause AND BSD-3-Clause",
+    "name_tag": "libnet",
+    "preprocessed_sha256": "59896766d283f447b7b36e6fd3f3be45bf22b348202b630fdabad2c68c1b3b0e",
+    "release": "1",
+    "sha256": "b5207b1d99e0aac121925bebfc78fc46fe9ae4f5d504eff3951f9400acf8f7df",
+    "summary": "C library for cross-platform network packet construction and injection",
+    "url": "https://github.com/libnet/libnet",
+    "version": "1.3"
+  },
+  "upstream_hints": {
+    "github": [
+      "libnet/libnet"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}
